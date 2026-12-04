@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:07:03+00:00",
+  "generated_at": "2026-12-04T04:08:00+00:00",
   "pools": {
     "alban-minville": {
       "periods": {
@@ -1673,7 +1673,7 @@
           }
         }
       },
-      "checked_at": "2026-12-03T13:06:49+00:00",
+      "checked_at": "2026-12-04T04:07:47+00:00",
       "status": "ok",
       "source_urls": [
         "https://www.ville-lunion.fr/sortir-bouger/piscine-municipale/"
@@ -1776,7 +1776,7 @@
           }
         }
       },
-      "checked_at": "2026-12-03T13:06:50+00:00",
+      "checked_at": "2026-12-04T04:07:48+00:00",
       "status": "ok",
       "source_urls": [
         "https://www.mairie-blagnac.fr/piscine-des-ramiers-et-activites"
@@ -1926,7 +1926,7 @@
           }
         }
       },
-      "checked_at": "2026-12-03T13:06:52+00:00",
+      "checked_at": "2026-12-04T04:07:50+00:00",
       "status": "ok",
       "source_urls": [
         "https://www.espacenautique-colomiers.com/infos-pratiques/horaires"
@@ -2240,7 +2240,7 @@
           }
         }
       },
-      "checked_at": "2026-12-03T13:06:52+00:00",
+      "checked_at": "2026-12-04T04:07:50+00:00",
       "status": "ok",
       "source_urls": [
         "https://www.castanet-tolosan.fr/creatrice/sports-et-loisirs/piscine-municipale-347.html"
@@ -2305,7 +2305,7 @@
           }
         }
       },
-      "checked_at": "2026-12-03T13:06:52+00:00",
+      "checked_at": "2026-12-04T04:07:50+00:00",
       "status": "ok",
       "source_urls": [
         "https://www.ramonville.fr/active/sport/piscine-alex-jany/"
@@ -2462,7 +2462,7 @@
           }
         }
       },
-      "checked_at": "2026-12-03T13:06:53+00:00",
+      "checked_at": "2026-12-04T04:07:51+00:00",
       "status": "ok",
       "source_urls": [
         "https://www.loasisdelaramee.fr/infos-pratiques/horaires-d-ouverture-au-public.html"
@@ -2471,7 +2471,7 @@
     "montauban-ingreo": {
       "periods": {
         "scolaire": {
-          "label": "Bassin nordique (semaine du 03/12 au 09/12)",
+          "label": "Bassin nordique",
           "schedule": {
             "mon": [
               [
@@ -2518,7 +2518,7 @@
           }
         },
         "vacances": {
-          "label": "Bassin nordique (semaine du 03/12 au 09/12)",
+          "label": "Bassin nordique",
           "schedule": {
             "mon": [
               [
@@ -2565,7 +2565,7 @@
           }
         }
       },
-      "checked_at": "2026-12-03T13:07:03+00:00",
+      "checked_at": "2026-12-04T04:08:00+00:00",
       "status": "ok",
       "source_urls": [
         "https://ingreo.fr/horaires.html"
