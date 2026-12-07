@@ -449,7 +449,8 @@ def main():
     # exceptions : manuelles conservées, extraites par IA remplacées si les annonces ont changé
     manual = [e for e in exc_file["exceptions"] if e.get("source") != "llm"]
     auto = [e for e in exc_file["exceptions"] if e.get("source") == "llm"]
-    blocks = sorted(set(en_brefs))
+    # Si Toulouse a refusé ce serveur, on reprend les annonces lues depuis le PC (maj_pc.py).
+    blocks = sorted(set(en_brefs)) or load_json(DATA / "en_bref.json", {"blocks": []})["blocks"]
     if blocks and os.environ.get("ANTHROPIC_API_KEY"):
         h = sha("\n".join(blocks))
         if state.get("_en_bref") != h:
