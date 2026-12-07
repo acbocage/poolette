@@ -13,6 +13,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  issues: write
 
 concurrency:
   group: poolette
@@ -71,3 +72,25 @@ jobs:
       - id: deploy_retry
         if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
+
+      # Une seule « issue » reste ouverte tant que le problème dure ; elle se ferme toute seule ensuite.
+      # La mention du propriétaire du dépôt déclenche l'e-mail de GitHub.
+      - name: Prévenir si des horaires ne sont plus à jour
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          python scripts/alerte.py > alerte.md
+          gh label create alerte --color D93F0B --force
+          num=$(gh issue list --label alerte --state open --json number --jq '.[0].number // empty')
+          if [ -s alerte.md ]; then
+            { echo "@$OWNER Poolette n'arrive plus à mettre à jour ces horaires :"; echo; cat alerte.md; } > corps.md
+            if [ -z "$num" ]; then
+              gh issue create --title "Poolette : horaires non mis à jour" --label alerte --body-file corps.md
+            else
+              gh issue edit "$num" --body-file corps.md
+            fi
+          elif [ -n "$num" ]; then
+            gh issue close "$num" --comment "Tous les horaires sont de nouveau à jour."
+          fi
