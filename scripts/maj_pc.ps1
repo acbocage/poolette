@@ -4,6 +4,8 @@ $repo = Split-Path -Parent $PSScriptRoot
 $log = Join-Path $env:LOCALAPPDATA 'Poolette-maj.log'
 $env:PYTHONIOENCODING = 'utf-8'
 $env:GIT_TERMINAL_PROMPT = '0'
+$PSDefaultParameterValues['Out-File:Encoding'] = 'utf8'
+[Console]::OutputEncoding = [Text.Encoding]::UTF8
 Set-Location $repo
 
 function Run($cmd) {
