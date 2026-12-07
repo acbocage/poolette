@@ -1,7 +1,7 @@
 # Tache planifiee Windows : horaires de Toulouse lus depuis ce PC puis envoyes sur GitHub.
 # Tourne dans une copie dediee du depot (%LOCALAPPDATA%\Poolette-maj), jamais dans le dossier de travail.
 $repo = Split-Path -Parent $PSScriptRoot
-$log = Join-Path $env:LOCALAPPDATA 'Poolette-maj.log'
+$log = Join-Path $env:USERPROFILE 'Poolette-maj.log'
 $env:PYTHONIOENCODING = 'utf-8'
 $env:GIT_TERMINAL_PROMPT = '0'
 $PSDefaultParameterValues['Out-File:Encoding'] = 'utf8'
