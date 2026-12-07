@@ -442,7 +442,7 @@ def main():
         except Exception as e:  # noqa: BLE001 - on garde les dernières données connues
             problems.append(f"{pid}: {e}")
             old = prev.get(pid)
-            if old and old.get("periods"):
+            if old and old.get("checked_at"):  # y compris une piscine d'été, sans période hors saison
                 entry = old | {"status": "stale"}  # checked_at conservé : l'appli passera en « non vérifié »
         out[pid] = entry
 
