@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "exceptions": [
     {
       "pool_id": "alban-minville",
@@ -15,14 +15,6 @@
       "to": "2026-12-14",
       "type": "closed",
       "note": "Manifestation sportive, fermée de 7h à 9h",
-      "source": "llm"
-    },
-    {
-      "pool_id": "jean-boiteux",
-      "from": "2026-12-08",
-      "to": "2026-12-08",
-      "type": "closed",
-      "note": "Fermée de 7h à 9h",
       "source": "llm"
     }
   ]
