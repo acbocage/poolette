@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "exceptions": [
-    {
-      "pool_id": "alban-minville",
-      "from": "2026-12-14",
-      "to": "2026-12-14",
-      "type": "closed",
-      "note": "Fermée de 7h à 9h (manifestation sportive)",
-      "source": "llm"
-    },
     {
       "pool_id": "alban-minville",
       "from": "2026-12-22",
