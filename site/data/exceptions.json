@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "exceptions": [
     {
       "pool_id": "alban-minville",
@@ -27,20 +27,6 @@
         ]
       ],
       "note": "Jeux aquatiques, 2 lignes réservées aux nageurs",
-      "source": "llm"
-    },
-    {
-      "pool_id": "leo-lagrange",
-      "from": "2026-12-19",
-      "to": "2026-12-20",
-      "type": "hours",
-      "slots": [
-        [
-          "08:30",
-          "15:00"
-        ]
-      ],
-      "note": "Jeux aquatiques, 4 lignes réservées aux nageurs",
       "source": "llm"
     },
     {
