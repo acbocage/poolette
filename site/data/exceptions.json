@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "exceptions": [
     {
       "pool_id": "alban-minville",
@@ -24,20 +24,6 @@
         [
           "10:00",
           "16:30"
-        ]
-      ],
-      "note": "Jeux aquatiques, 2 lignes réservées aux nageurs",
-      "source": "llm"
-    },
-    {
-      "pool_id": "alex-jany-toulouse",
-      "from": "2026-12-22",
-      "to": "2026-12-22",
-      "type": "hours",
-      "slots": [
-        [
-          "14:00",
-          "16:00"
         ]
       ],
       "note": "Jeux aquatiques, 2 lignes réservées aux nageurs",
