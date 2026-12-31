@@ -1,19 +1,4 @@
 {
-  "updated": "2026-12-30",
-  "exceptions": [
-    {
-      "pool_id": "alban-minville",
-      "from": "2026-12-30",
-      "to": "2026-12-30",
-      "type": "hours",
-      "slots": [
-        [
-          "10:00",
-          "16:30"
-        ]
-      ],
-      "note": "Jeux aquatiques, deux lignes d'eau gardées pour les nageurs",
-      "source": "llm"
-    }
-  ]
+  "updated": "2026-12-31",
+  "exceptions": []
 }
